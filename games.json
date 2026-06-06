@@ -1,0 +1,210 @@
+{
+  "games": {
+    "DOI106": {
+      "board": [
+        [
+          "r",
+          "n",
+          "b",
+          "q",
+          "k",
+          "b",
+          "n",
+          "r"
+        ],
+        [
+          "p",
+          null,
+          "p",
+          "p",
+          "p",
+          "p",
+          "p",
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          "p",
+          null,
+          null,
+          null,
+          null,
+          null,
+          "p"
+        ],
+        [
+          null,
+          "P",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          "P",
+          "P"
+        ],
+        [
+          "P",
+          null,
+          "P",
+          "P",
+          "P",
+          "P",
+          null,
+          null
+        ],
+        [
+          "R",
+          "N",
+          "B",
+          "Q",
+          "K",
+          "B",
+          "N",
+          "R"
+        ]
+      ],
+      "turn": "black",
+      "enPassant": null,
+      "castling": {
+        "WK": true,
+        "WQ": true,
+        "BK": true,
+        "BQ": true
+      },
+      "captured": {
+        "white": [],
+        "black": []
+      },
+      "lastMove": [
+        6,
+        6,
+        5,
+        6
+      ],
+      "status": "playing",
+      "winner": null,
+      "createdAt": "2026-06-06T04:58:54.434Z",
+      "blackJoined": true
+    },
+    "GQT555": {
+      "board": [
+        [
+          "r",
+          "n",
+          "b",
+          "q",
+          "k",
+          "b",
+          "n",
+          "r"
+        ],
+        [
+          "p",
+          "p",
+          "p",
+          "p",
+          "p",
+          "p",
+          "p",
+          "p"
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "P",
+          "P",
+          "P",
+          "P",
+          "P",
+          "P",
+          "P",
+          "P"
+        ],
+        [
+          "R",
+          "N",
+          "B",
+          "Q",
+          "K",
+          "B",
+          "N",
+          "R"
+        ]
+      ],
+      "turn": "white",
+      "enPassant": null,
+      "castling": {
+        "WK": true,
+        "WQ": true,
+        "BK": true,
+        "BQ": true
+      },
+      "captured": {
+        "white": [],
+        "black": []
+      },
+      "lastMove": null,
+      "status": "waiting",
+      "winner": null,
+      "createdAt": "2026-06-06T05:04:02.258Z"
+    }
+  }
+}
